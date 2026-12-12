@@ -3,7 +3,7 @@
 **Estudiante:** Anthony Gonzalo Criollo Lasso · **Universidad:** UIDE
 **Asignatura:** Principios de Sistemas de Software Distribuido · **Docente:** Flavio Eduardo López Vasco
 
-**Video de demostración:** `ENLACE_AL_VIDEO` *(reemplazar por el enlace del video)*
+**Video de demostración:** (https://youtu.be/b0NjPrfST1E)
 
 ---
 
@@ -515,6 +515,6 @@ Se probó con un cliente de prueba por sockets (JSON a mano) y con la interfaz g
 
 ## 9. Créditos
 
-Los 10 personajes (Spider-Man, Batman, Iron Man, Superman, Thor, Hulk, Capitán América, Harry Potter, Katniss Everdeen y Mujer Maravilla) son personajes de películas; sus nombres y obras pertenecen a sus respectivos titulares y aquí se usan solo con fines académicos. Las frases del juego son de redacción propia. Las imágenes de `img/` (los 10 personajes, `congratulations.png` y `defeat.png`) fueron obtenidas de internet por el autor y se usan únicamente en este trabajo académico. Fuentes: *[completar: sitio web y fecha de consulta de cada imagen]*. Todas se convirtieron a PNG de 360×360 píxeles.
+Los 10 personajes (Spider-Man, Batman, Iron Man, Superman, Thor, Hulk, Capitán América, Harry Potter, Katniss Everdeen y Mujer Maravilla) son personajes de películas; sus nombres y obras pertenecen a sus respectivos titulares y aquí se usan solo con fines académicos. Las frases del juego son de redacción propia. Las imágenes de `img/` (los 10 personajes, `congratulations.png` y `defeat.png`) fueron obtenidas de internet por el autor y se usan únicamente en este trabajo académico. Fuentes: https://imagen.online-convert.com/es/convertir-a-png. Todas se convirtieron a PNG de 360×360 píxeles.
 
 **Usar otros personajes:** el juego está dirigido por datos. Basta con editar `tcp/src/main/resources/characters.json` (id, nombre, alias aceptados, 4 frases e imagen) y copiar las imágenes a `img/` (PNG **real**, no un JPG o WebP renombrado; cuadradas y de menos de ~40 KB para UDP). No hay que tocar el código Java. Librería JSON: [org.json](https://github.com/stleary/JSON-java) 20231013.
