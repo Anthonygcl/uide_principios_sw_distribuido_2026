@@ -1,0 +1,6 @@
+apply plugin: 'java-library'
+
+// Librería JSON usada en todo el protocolo (la misma que usa el código base del curso)
+dependencies {
+    api 'org.json:json:20231013'
+}

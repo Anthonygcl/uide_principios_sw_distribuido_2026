@@ -1,0 +1,29 @@
+sequenceDiagram
+    autonumber
+    participant C as Cliente (GUI)
+    participant S as Servidor (ClientHandler)
+    C->>S: hello {name}
+    S-->>C: welcome {reglas, marcador}
+    S-->>C: question {frase 1, imagen oculta}
+    loop hasta 3 aciertos o 60 s
+        alt pide otra pista
+            C->>S: more
+            S-->>C: hint {frase n}
+        else intenta adivinar
+            C->>S: guess {answer}
+            S-->>C: result {correct, points, imagen si acierta}
+            S-->>C: question {nuevo personaje}
+        else cambia de personaje
+            C->>S: next
+            S-->>C: question {nuevo personaje}
+        end
+    end
+    S-->>C: game_over {won, score, imagen victoria o derrota, marcador}
+    S-->>C: continue_prompt
+    C->>S: continue {continue: true | false}
+    alt true
+        S-->>C: question (nueva partida)
+    else false
+        S-->>C: bye (se cierra este cliente, el servidor sigue activo)
+    end
+    Note over C,S: Cualquier mensaje inválido recibe {type:"error", payload:{code, message}} y la partida continúa

@@ -1,0 +1,7 @@
+.gradle/
+build/
+out/
+.idea/
+*.class
+leaderboard.json
+leaderboard.json.tmp

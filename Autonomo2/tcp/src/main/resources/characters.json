@@ -1,0 +1,122 @@
+[
+  {
+    "id": "spiderman",
+    "name": "Spider-Man",
+    "aliases": ["spiderman", "spider-man", "spider man", "hombre araña", "el hombre araña", "peter parker"],
+    "image": "spiderman.png",
+    "phrases": [
+      "Una picadura durante una excursión escolar cambió mi vida de estudiante en Nueva York.",
+      "Mi tío Ben me enseñó que un gran poder conlleva una gran responsabilidad.",
+      "Me llamo Peter Parker y lanzo telarañas desde las muñecas.",
+      "Soy tu amigable vecino y me balanceo entre rascacielos con un traje rojo y azul."
+    ]
+  },
+  {
+    "id": "batman",
+    "name": "Batman",
+    "aliases": ["batman", "bruce wayne", "el caballero oscuro", "caballero de la noche", "hombre murciélago"],
+    "image": "batman.png",
+    "phrases": [
+      "Perdí a mis padres de niño en un callejón oscuro.",
+      "Mi mayordomo Alfred cuida mi mansión y mis secretos.",
+      "Protejo Gotham de villanos como el Joker, aunque no tengo superpoderes.",
+      "Soy un millonario llamado Bruce Wayne que se viste de murciélago por la noche."
+    ]
+  },
+  {
+    "id": "ironman",
+    "name": "Iron Man",
+    "aliases": ["iron man", "ironman", "hombre de hierro", "tony stark"],
+    "image": "ironman.png",
+    "phrases": [
+      "Construí mi primera armadura en una cueva, con chatarra.",
+      "Mi asistente de inteligencia artificial se llamaba JARVIS.",
+      "Soy genio, millonario, playboy y filántropo: Tony Stark.",
+      "Vuelo con una armadura roja y dorada, tengo un reactor en el pecho y soy un Vengador."
+    ]
+  },
+  {
+    "id": "superman",
+    "name": "Superman",
+    "aliases": ["superman", "clark kent", "kal-el", "kal el", "hombre de acero"],
+    "image": "superman.png",
+    "phrases": [
+      "Mi planeta natal explotó y mi cohete aterrizó en una granja de Kansas.",
+      "Trabajo como reportero en el Daily Planet bajo el nombre de Clark Kent.",
+      "Mi debilidad es una roca verde llamada kriptonita.",
+      "Vuelo con una capa roja y una S en el pecho: soy el Hombre de Acero."
+    ]
+  },
+  {
+    "id": "thor",
+    "name": "Thor",
+    "aliases": ["thor", "dios del trueno"],
+    "image": "thor.png",
+    "phrases": [
+      "Fui desterrado de Asgard por mi arrogancia.",
+      "Mi hermano adoptivo Loki siempre arma travesuras.",
+      "Mi martillo se llama Mjolnir y solo los dignos pueden levantarlo.",
+      "Soy el dios nórdico del trueno, rubio, de capa roja y miembro de los Vengadores."
+    ]
+  },
+  {
+    "id": "hulk",
+    "name": "Hulk",
+    "aliases": ["hulk", "el increible hulk", "increible hulk", "bruce banner"],
+    "image": "hulk.png",
+    "phrases": [
+      "Un experimento con rayos gamma cambió mi cuerpo para siempre.",
+      "Soy un científico llamado Bruce Banner que intenta mantener la calma.",
+      "Cuando me enojo me pongo enorme y de color verde.",
+      "Soy un gigante verde, muy fuerte y muy enojón, de los Vengadores."
+    ]
+  },
+  {
+    "id": "capitan",
+    "name": "Capitán América",
+    "aliases": ["capitan america", "capitan", "steve rogers", "america"],
+    "image": "capitan.png",
+    "phrases": [
+      "Fui un joven flaco de Brooklyn que quería alistarse en la guerra.",
+      "Pasé décadas congelado en el hielo.",
+      "Mi escudo circular es de vibranium y lo lanzo como un boomerang.",
+      "Soy Steve Rogers, el primer Vengador, con una estrella blanca en el pecho."
+    ]
+  },
+  {
+    "id": "harry",
+    "name": "Harry Potter",
+    "aliases": ["harry potter", "harry", "potter"],
+    "image": "harry.png",
+    "phrases": [
+      "Viví bajo las escaleras en casa de mis tíos hasta que llegó una carta por lechuza.",
+      "Mis mejores amigos se llaman Ron y Hermione.",
+      "Estudio en Hogwarts, uso gafas redondas y tengo una cicatriz en forma de rayo.",
+      "Soy el niño mago que sobrevivió al ataque de Voldemort."
+    ]
+  },
+  {
+    "id": "katniss",
+    "name": "Katniss Everdeen",
+    "aliases": ["katniss", "katniss everdeen", "everdeen"],
+    "image": "katniss.png",
+    "phrases": [
+      "Me ofrecí como voluntaria para salvar a mi hermana pequeña.",
+      "Vengo del Distrito 12 y soy muy buena con el arco.",
+      "Me llaman «la chica en llamas» y mi símbolo es un sinsajo.",
+      "Soy la protagonista de Los Juegos del Hambre."
+    ]
+  },
+  {
+    "id": "wonderwoman",
+    "name": "Mujer Maravilla",
+    "aliases": ["mujer maravilla", "wonder woman", "wonderwoman", "diana prince", "diana"],
+    "image": "wonderwoman.png",
+    "phrases": [
+      "Crecí en una isla escondida donde solo viven mujeres guerreras.",
+      "Mi madre es la reina Hipólita y mi nombre de princesa es Diana.",
+      "Uso un lazo de la verdad, brazaletes y una tiara.",
+      "Soy la superheroína amazona de DC, famosa en el cine junto a Batman y Superman."
+    ]
+  }
+]

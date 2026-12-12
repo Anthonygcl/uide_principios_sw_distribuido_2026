@@ -1,0 +1,58 @@
+classDiagram
+    direction TB
+
+    class GameServer {
+        -port : int
+        +run()
+        +main(args)
+    }
+    class ClientHandler {
+        -state : State
+        -playerName : String
+        +run()
+        -dispatch(msg) boolean
+        -endGame()
+    }
+    class GameSession {
+        +NEEDED = 3
+        +TIME_LIMIT_SECONDS = 60
+        +start()
+        +guess(answer) GuessOutcome
+        +more() String
+        +next()
+        +checkExpired() boolean
+        +worth() int
+    }
+    class CharacterRepository {
+        +load(imgDir) CharacterRepository
+        +all() List~GameCharacter~
+    }
+    class GameCharacter {
+        -name : String
+        -phrases : List~String~
+        -imageBytes : byte[]
+        +matches(answer) boolean
+    }
+    class Leaderboard {
+        +add(entry) int
+        +topJson(n) JSONArray
+    }
+    class Entry {
+        -name : String
+        -score : int
+        -won : boolean
+        -seconds : int
+    }
+    class UdpGameServer {
+        +run()
+        -handle(packet) byte[]
+    }
+
+    GameServer --> CharacterRepository : carga
+    GameServer --> Leaderboard : comparte
+    GameServer ..> ClientHandler : crea 1 hilo por cliente
+    ClientHandler --> GameSession : 1 por partida
+    ClientHandler --> Leaderboard : registra puntajes
+    GameSession o-- GameCharacter : elige 3 distintos
+    CharacterRepository *-- GameCharacter
+    Leaderboard *-- Entry

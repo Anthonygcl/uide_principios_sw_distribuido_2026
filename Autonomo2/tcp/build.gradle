@@ -1,0 +1,30 @@
+dependencies {
+    implementation project(':common')
+}
+
+// Valores por defecto: host localhost, puerto 8080.
+// Se pueden cambiar así:  gradle runTcpClient -Phost=192.168.1.50 -Pport=9000
+def gameHost  = (project.findProperty('host')  ?: 'localhost').toString()
+def gamePort  = (project.findProperty('port')  ?: '8080').toString()
+def imgDir    = (project.findProperty('img')   ?: 'img').toString()
+def boardFile = (project.findProperty('board') ?: 'leaderboard.json').toString()
+
+task runTcpServer(type: JavaExec) {
+    group = 'juego TCP'
+    description = 'Inicia el servidor TCP (puerto 8080 por defecto): gradle runTcpServer -Pport=8080'
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass.set('tcp.server.GameServer')
+    workingDir = rootProject.projectDir          // así encuentra la carpeta img/ y leaderboard.json
+    systemProperty 'game.img.dir', imgDir
+    systemProperty 'game.leaderboard', boardFile
+    args gamePort
+}
+
+task runTcpClient(type: JavaExec) {
+    group = 'juego TCP'
+    description = 'Inicia el cliente TCP con interfaz gráfica: gradle runTcpClient -Phost=localhost -Pport=8080'
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass.set('tcp.client.GameClient')
+    workingDir = rootProject.projectDir
+    args gameHost, gamePort
+}

@@ -1,0 +1,6 @@
+// Proyecto multi-módulo:
+//   common -> protocolo JSON, utilidades de imagen e interfaz gráfica compartida
+//   tcp    -> juego completo (cliente y servidor TCP)
+//   udp    -> versión reducida (cliente y servidor UDP)
+rootProject.name = 'autonomo2'
+include 'common', 'tcp', 'udp'

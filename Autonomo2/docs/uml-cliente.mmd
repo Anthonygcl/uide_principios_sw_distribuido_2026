@@ -1,0 +1,58 @@
+classDiagram
+    direction TB
+
+    class Listener {
+        <<interface>>
+        +onName(name)
+        +onGuess(text)
+        +onMore()
+        +onNext()
+        +onContinue(again)
+        +onClose()
+    }
+    class ClientGui {
+        +setMode(Mode)
+        +println(text)
+        +setImage(image)
+        +startCountdown(seconds)
+    }
+    class PicturePanel
+    class OutputPanel
+    class GameClient {
+        -readLoop(socket)
+        -handle(msg)
+    }
+    class UdpGameClient {
+        -exchange(name)
+    }
+    class Protocol {
+        <<utility>>
+        +DEFAULT_PORT = 8080
+        +message(type, payload) JSONObject
+        +error(code, text) JSONObject
+        +parse(line) JSONObject
+        +requireString(payload, key, max) String
+        +requireName(payload) String
+    }
+    class ProtocolException {
+        -code : String
+        +getCode() String
+    }
+    class ImageUtil {
+        <<utility>>
+        +toJson(name, bytes) JSONObject
+        +decode(json) BufferedImage
+    }
+    class LineReader {
+        +readLine() String
+        +discardPartial()
+    }
+
+    GameClient ..|> Listener
+    UdpGameClient ..|> Listener
+    GameClient --> ClientGui : usa
+    UdpGameClient --> ClientGui : usa
+    ClientGui *-- PicturePanel
+    ClientGui *-- OutputPanel
+    ClientGui ..> Listener : notifica al usuario
+    Protocol ..> ProtocolException : lanza

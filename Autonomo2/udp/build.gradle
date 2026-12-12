@@ -1,0 +1,25 @@
+dependencies {
+    implementation project(':common')
+}
+
+// Valores por defecto: host localhost, puerto 8080.
+def gameHost = (project.findProperty('host') ?: 'localhost').toString()
+def gamePort = (project.findProperty('port') ?: '8080').toString()
+
+task runUdpServer(type: JavaExec) {
+    group = 'juego UDP'
+    description = 'Inicia el servidor UDP (puerto 8080 por defecto): gradle runUdpServer -Pport=8080'
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass.set('udp.server.UdpGameServer')
+    workingDir = rootProject.projectDir
+    args gamePort
+}
+
+task runUdpClient(type: JavaExec) {
+    group = 'juego UDP'
+    description = 'Inicia el cliente UDP con interfaz gráfica: gradle runUdpClient -Phost=localhost -Pport=8080'
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass.set('udp.client.UdpGameClient')
+    workingDir = rootProject.projectDir
+    args gameHost, gamePort
+}
